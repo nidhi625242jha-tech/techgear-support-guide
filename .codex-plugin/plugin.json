@@ -1,0 +1,7 @@
+{
+  "name": "techgear-support-pilot",
+  "version": "1.0.0",
+  "description": "Private support pilot for PulsePods Pro and VoltBrick 100W diagnostics and RMA pre-screening.",
+  "skills": "./skills/",
+  "interface": { "displayName": "TechGear Support Pilot" }
+}
